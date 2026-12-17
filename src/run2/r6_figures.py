@@ -188,13 +188,16 @@ def plot_hard(csv, outbase, outdir=FIG):
         for grp, col, m, ls in HARD_G:
             if grp in g:
                 ax.plot(g.obj1_loss_kw, g[grp], color=col, marker=m, markersize=3, linestyle=ls, linewidth=0.8, label=grp.replace('MOEAs-', 'six MOEAs / '))
-        for _, r in g.iterrows():
-            ax.text(r.obj1_loss_kw, 1.04, str(int(r.exch_dist_to_minloss)), ha='center', fontsize=7, color='#6b6b6b')
-        ax.set_ylim(-0.03, 1.1); ax.set_xlabel('Power loss of the Pareto point (kW)')
+        last, lev = None, 0
+        for _, r in g.iterrows():  # stagger labels of points closer than 1.5 kW so that none overlap (review 2026-12-17)
+            lev = (lev + 1) % 4 if last is not None and r.obj1_loss_kw - last < 1.5 else 0
+            last = r.obj1_loss_kw
+            ax.text(r.obj1_loss_kw, 1.03 + 0.04 * lev, str(int(r.exch_dist_to_minloss)), ha='center', fontsize=6, color='#6b6b6b')
+        ax.set_ylim(-0.03, 1.2); ax.set_xlabel('Power loss of the Pareto point (kW)')
         ax.text(0.98, 0.05, ik, transform=ax.transAxes, ha='right', fontsize=7)
     axs[0].set_ylabel('Fraction of runs that found the point (–)')
-    axs[0].text(0.0, 1.13, 'numbers: branch-exchange distance to the minimum-loss configuration', transform=axs[0].transAxes, fontsize=7)
-    axs[1].legend(loc='lower left', handlelength=2.2)
+    axs[0].text(0.0, 1.06, 'numbers: branch-exchange distance to the minimum-loss configuration', transform=axs[0].transAxes, fontsize=7)
+    axs[1].legend(loc='center left', bbox_to_anchor=(0.02, 0.42), handlelength=2.2)
     fig.subplots_adjust(wspace=0.06)
     save(fig, outbase, outdir)
 
@@ -217,9 +220,8 @@ def plot_ranks(csv, outbase, outdir=FIG):
         for _, r in g.iterrows():
             enc = r.variant.split('-')[1]
             ax.plot(r.mean_rank, y[r.variant], 'o', color=ENC_COL[enc], markersize=4)
-        ax.set_xlabel('Mean rank over 6 instances (–, lower = better)')
-        ax.text(0.98, 0.30, f'{lab}\nshaded: best + Nemenyi CD ({cd:.1f})', transform=ax.transAxes, ha='right', fontsize=7,
-                bbox=dict(facecolor='white', edgecolor='none', alpha=0.85, pad=1.5))
+        ax.set_xlabel('Mean rank over 6 instances (lower is better)')
+        ax.text(0.0, 1.02, lab.capitalize(), transform=ax.transAxes, ha='left', fontsize=7)
     axs[0].set_yticks(range(len(order))); axs[0].set_yticklabels([vlab(v) for v in order[::-1]])
     fig.subplots_adjust(wspace=0.06)
     save(fig, outbase, outdir)
