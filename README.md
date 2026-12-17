@@ -15,7 +15,7 @@ All values are copied from `results/RESULTS_SUMMARY.md` (run 1) and `results/run
 
 | feeder | buses / branches / m | candidate m-subsets | radial | PF non-converged | feasible (PF) | Vmin >= 0.90 | time (4 processes) |
 |---|---|---|---|---|---|---|---|
-| 33 | 33 / 37 / 5 | 376,992 | 50,751 | 6,073 | 44,678 | 11,394 | 0.70 s + 7.25 s = 7.84 s |
+| 33 | 33 / 37 / 5 | 376,992 | 50,751 | 6,073 | 44,678 | 11,394 | 0.60 s + 7.25 s = 7.84 s |
 | 69 | 69 / 73 / 5 | 4,187,106 | 407,924 | 17,703 | 390,221 | 121,103 | 6.44 s + 119.43 s = 125.88 s |
 
 - 33-bus minimum loss 139.5513 kW, open {7, 9, 14, 32, 37} (unique). Base case (open 33-37): 202.677 kW.
