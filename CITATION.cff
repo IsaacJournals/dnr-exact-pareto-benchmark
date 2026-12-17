@@ -3,6 +3,7 @@ message: "If you use this code or data, please cite it as below."
 title: "Exact Pareto fronts from exhaustive radial topology enumeration as ground truth for benchmarking multi objective metaheuristics in distribution network reconfiguration: code and data"
 version: 1.0.0
 date-released: 2026-12-17
+doi: 10.5281/zenodo.25312330
 license: MIT
 repository-code: "https://github.com/IsaacJournals/dnr-exact-pareto-benchmark"
 authors:

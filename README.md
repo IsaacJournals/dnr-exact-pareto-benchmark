@@ -1,5 +1,7 @@
 # Exact Pareto fronts for distribution network reconfiguration: code and data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25312330.svg)](https://doi.org/10.5281/zenodo.25312330)
+
 This repository holds the code and data for the paper
 
 > **Exact Pareto fronts from exhaustive radial topology enumeration as ground truth for benchmarking multi objective metaheuristics in distribution network reconfiguration**
@@ -149,7 +151,7 @@ Anyone using pymoo 0.6.2's SPEA2 in a long-lived process should pass a fresh sur
 
 Please cite the paper and this repository. Citation metadata is in `CITATION.cff`, and GitHub shows a "Cite this repository" button for it.
 
-> K. Rajalakshmi, R. Augustian Isaac. *Exact Pareto fronts from exhaustive radial topology enumeration as ground truth for benchmarking multi objective metaheuristics in distribution network reconfiguration: code and data* (v1.0.0), 2026. https://github.com/IsaacJournals/dnr-exact-pareto-benchmark. DOI will be added after the Zenodo release.
+> K. Rajalakshmi, R. Augustian Isaac. *Exact Pareto fronts from exhaustive radial topology enumeration as ground truth for benchmarking multi objective metaheuristics in distribution network reconfiguration: code and data* (v1.0.0), 2026. https://github.com/IsaacJournals/dnr-exact-pareto-benchmark. https://doi.org/10.5281/zenodo.25312330
 
 ## License
 
