@@ -8,3 +8,5 @@ __pycache__/
 .venv/
 venv/
 .DS_Store
+cache_run3*/
+__pycache__/
