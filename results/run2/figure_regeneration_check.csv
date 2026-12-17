@@ -1,0 +1,8 @@
+figure,csv,png_identical_after_regeneration,n_pixels_differing,pdf_exists
+fig_r2_hv_box_small,fig_r2_hv_box_small.csv,True,0,True
+fig_r2_hv_box_large,fig_r2_hv_box_large.csv,True,0,True
+fig_r2_anytime,fig_r2_anytime.csv,True,0,True
+fig_r2_fraction_found_heatmap,fig_r2_fraction_found_heatmap.csv,True,0,True
+fig_r2_decoder_bias,fig_r2_decoder_bias.csv,True,0,True
+fig_r2_hard_points,fig_r2_hard_points.csv,True,0,True
+fig_r2_mean_ranks,fig_r2_mean_ranks.csv,True,0,True

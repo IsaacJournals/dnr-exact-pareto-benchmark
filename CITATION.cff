@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Exact Pareto fronts from exhaustive radial topology enumeration as ground truth for benchmarking multi objective metaheuristics in distribution network reconfiguration: code and data"
+version: 1.0.0
+date-released: 2026-12-17
+license: MIT
+repository-code: "https://github.com/IsaacJournals/dnr-exact-pareto-benchmark"
+authors:
+  - family-names: Rajalakshmi
+    given-names: K.
+    affiliation: "Easwari Engineering College, Chennai, India"
+    orcid: "https://orcid.org/0009-0009-9574-5737"
+  - family-names: Augustian Isaac
+    given-names: R.
+    affiliation: "Saveetha Engineering College, Chennai, India"
+    orcid: "https://orcid.org/0009-0004-6479-6885"
+keywords:
+  - distribution network reconfiguration
+  - multi-objective optimisation
+  - exact Pareto front
+  - exhaustive enumeration
+  - metaheuristic benchmarking
+  - reliability

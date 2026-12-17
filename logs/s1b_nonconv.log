@@ -1,0 +1,2 @@
+{"feeder": "33", "n_nonconverged": 6073, "n_sampled": 200, "n_converged_with_maxit5000": 0, "max_converging_load_scale_quantiles": {"min": 0.6086, "q25": 0.7592, "median": 0.8588, "q75": 0.9207, "max": 0.9988}, "frac_sample_scale_below_1": 1.0}
+{"feeder": "69", "n_nonconverged": 17703, "n_sampled": 200, "n_converged_with_maxit5000": 1, "max_converging_load_scale_quantiles": {"min": 0.7861, "q25": 0.8918, "median": 0.9331, "q75": 0.9766, "max": 0.9998}, "frac_sample_scale_below_1": 0.995}

@@ -1,0 +1,10 @@
+# Python 3.13 (runs used CPython 3.13.18). Versions as recorded in results/run_meta.json
+# and results/run2/run_meta.json.
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+pyarrow==26.0.1
+networkx==3.7
+matplotlib==3.11.2
+pymoo==0.6.2
+numba==0.68.1   # required by pymoo's AGE-MOEA

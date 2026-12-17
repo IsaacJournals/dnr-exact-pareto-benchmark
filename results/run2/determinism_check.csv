@@ -1,0 +1,5 @@
+instance,alg,enc,setting,seed,identical_non_timing_fields
+33-R0,PLS,tree,-,0,True
+33-R0,NSGA2,E1R,S3,1,True
+69-R0,RS,E2,-,2,True
+33-R1,SPEA2,E2,S3,3,True

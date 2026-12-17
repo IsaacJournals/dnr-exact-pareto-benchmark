@@ -1,0 +1,13 @@
+{
+  "title": "Exact Pareto fronts from exhaustive radial topology enumeration as ground truth for benchmarking multi objective metaheuristics in distribution network reconfiguration: code and data",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "description": "Code and data for the paper 'Exact Pareto fronts from exhaustive radial topology enumeration as ground truth for benchmarking multi objective metaheuristics in distribution network reconfiguration'. Includes exhaustive enumeration of every radial configuration of the IEEE 33-bus (50,751) and 69-bus (407,924) feeders with a batched backward/forward sweep power flow and a parametric reliability model (ENS, SAIDI), the exact Pareto fronts for loss-reliability objective sets, the run-1 and run-2 benchmarks of six pymoo MOEAs, random search and Pareto local search against the exact fronts with all raw run records, statistics and figure scripts.",
+  "creators": [
+    {"name": "Rajalakshmi, K.", "affiliation": "Easwari Engineering College, Chennai, India", "orcid": "0009-0009-9574-5737"},
+    {"name": "Augustian Isaac, R.", "affiliation": "Saveetha Engineering College, Chennai, India", "orcid": "0009-0004-6479-6885"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["distribution network reconfiguration", "multi-objective optimisation", "exact Pareto front", "exhaustive enumeration", "metaheuristic benchmarking", "reliability", "NSGA-II", "Pareto local search"]
+}

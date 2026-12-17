@@ -1,0 +1,338 @@
+{
+ "run1_runs_at_plateau_69bus_by_budget": {
+  "5000": 98,
+  "25000": 105
+ },
+ "run1_runs_at_plateau_by_variant": [
+  {
+   "budget": 5000,
+   "alg": "AGEMOEA",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 10
+  },
+  {
+   "budget": 5000,
+   "alg": "AGEMOEA",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 9
+  },
+  {
+   "budget": 5000,
+   "alg": "NSGA2",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 9
+  },
+  {
+   "budget": 5000,
+   "alg": "NSGA2",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 7
+  },
+  {
+   "budget": 5000,
+   "alg": "NSGA3",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 12
+  },
+  {
+   "budget": 5000,
+   "alg": "NSGA3",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 13
+  },
+  {
+   "budget": 5000,
+   "alg": "SMSEMOA",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 6
+  },
+  {
+   "budget": 5000,
+   "alg": "SMSEMOA",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 6
+  },
+  {
+   "budget": 5000,
+   "alg": "SPEA2",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 10
+  },
+  {
+   "budget": 5000,
+   "alg": "SPEA2",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 16
+  },
+  {
+   "budget": 25000,
+   "alg": "AGEMOEA",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 10
+  },
+  {
+   "budget": 25000,
+   "alg": "AGEMOEA",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 8
+  },
+  {
+   "budget": 25000,
+   "alg": "MOEAD",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 4
+  },
+  {
+   "budget": 25000,
+   "alg": "MOEAD",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 9
+  },
+  {
+   "budget": 25000,
+   "alg": "NSGA2",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 9
+  },
+  {
+   "budget": 25000,
+   "alg": "NSGA2",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 4
+  },
+  {
+   "budget": 25000,
+   "alg": "NSGA3",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 13
+  },
+  {
+   "budget": 25000,
+   "alg": "NSGA3",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 13
+  },
+  {
+   "budget": 25000,
+   "alg": "SMSEMOA",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 6
+  },
+  {
+   "budget": 25000,
+   "alg": "SMSEMOA",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 4
+  },
+  {
+   "budget": 25000,
+   "alg": "SPEA2",
+   "enc": "E1P",
+   "n_runs_at_0.982033": 9
+  },
+  {
+   "budget": 25000,
+   "alg": "SPEA2",
+   "enc": "E1R",
+   "n_runs_at_0.982033": 16
+  }
+ ],
+ "matching_single_missing_vectors": [],
+ "run1_plateau_runs_n_found": {
+  "14": 203
+ },
+ "run1_plateau_missing_sets_matching_hv": [
+  {
+   "n_found": 14,
+   "missing_vec_ids": [
+    1,
+    2,
+    3,
+    8,
+    17,
+    19
+   ],
+   "missing_loss_kw": [
+    99.947,
+    100.683,
+    100.974,
+    107.085,
+    129.75,
+    134.42
+   ],
+   "missing_ENS": [
+    66343.7,
+    65764.7,
+    65670.1,
+    64157.8,
+    62431.0,
+    62135.1
+   ]
+  },
+  {
+   "n_found": 14,
+   "missing_vec_ids": [
+    1,
+    2,
+    8,
+    12,
+    18,
+    19
+   ],
+   "missing_loss_kw": [
+    99.947,
+    100.683,
+    107.085,
+    116.621,
+    131.567,
+    134.42
+   ],
+   "missing_ENS": [
+    66343.7,
+    65764.7,
+    64157.8,
+    63395.8,
+    62221.6,
+    62135.1
+   ]
+  },
+  {
+   "n_found": 14,
+   "missing_vec_ids": [
+    1,
+    3,
+    12,
+    17,
+    18,
+    19
+   ],
+   "missing_loss_kw": [
+    99.947,
+    100.974,
+    116.621,
+    129.75,
+    131.567,
+    134.42
+   ],
+   "missing_ENS": [
+    66343.7,
+    65670.1,
+    63395.8,
+    62431.0,
+    62221.6,
+    62135.1
+   ]
+  }
+ ],
+ "run1_plateau_runs_frac_of_69bus_moea_runs": 0.15378787878787878,
+ "run2_plateau": {
+  "n_runs": 49,
+  "n_runs_by_budget": {
+   "5000": 30,
+   "25000": 19
+  },
+  "n_runs_by_variant_large": {
+   "AGEMOEA-E1R": 5,
+   "MOEAD-E1P": 3,
+   "MOEAD-E1R": 1,
+   "SPEA2-E1P": 10
+  },
+  "missing_vec_ids_counts": {
+   "1|3|12|17|18|19": 49
+  },
+  "n_runs_total": 1320
+ },
+ "run1_plateau_reruns": [
+  {
+   "alg": "AGEMOEA",
+   "enc": "E1P",
+   "seed": 4,
+   "hv_ratio_rerun": 0.982033,
+   "hv_ratio_run1_file": 0.982033,
+   "missing_vec_ids": [
+    1,
+    3,
+    12,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "alg": "MOEAD",
+   "enc": "E1P",
+   "seed": 0,
+   "hv_ratio_rerun": 0.982033,
+   "hv_ratio_run1_file": 0.982033,
+   "missing_vec_ids": [
+    1,
+    3,
+    12,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "alg": "NSGA2",
+   "enc": "E1P",
+   "seed": 2,
+   "hv_ratio_rerun": 0.982033,
+   "hv_ratio_run1_file": 0.982033,
+   "missing_vec_ids": [
+    1,
+    3,
+    12,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "alg": "NSGA3",
+   "enc": "E1P",
+   "seed": 3,
+   "hv_ratio_rerun": 0.982033,
+   "hv_ratio_run1_file": 0.982033,
+   "missing_vec_ids": [
+    1,
+    3,
+    12,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "alg": "SMSEMOA",
+   "enc": "E1P",
+   "seed": 6,
+   "hv_ratio_rerun": 0.982033,
+   "hv_ratio_run1_file": 0.982033,
+   "missing_vec_ids": [
+    1,
+    3,
+    12,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "alg": "SPEA2",
+   "enc": "E1P",
+   "seed": 1,
+   "hv_ratio_rerun": 0.982033,
+   "hv_ratio_run1_file": 0.982033,
+   "missing_vec_ids": [
+    1,
+    3,
+    12,
+    17,
+    18,
+    19
+   ]
+  }
+ ],
+ "note": "hv_ratio_without = HV ratio of the exact front with that single vector removed; the plateau value equals it for the listed vector(s)"
+}

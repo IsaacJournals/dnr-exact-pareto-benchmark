@@ -1,0 +1,23 @@
+feeder,check,run1,run2,ok,detail
+33,n_radial_enumerated,50751,50751,True,
+33,matrix_tree_count,50751,50751,True,
+33,n_candidate_subsets,376992,376992,True,
+33,cotree_set_equals_table,True,True,True,
+33,n_pf_nonconverged,6073,6073,True,
+33,min_loss_kw,139.551347,139.551347,True,"1 optimal configuration(s); open (1-based) [7, 9, 14, 32, 37]"
+33,min_ENS_R0,40073.88338,40073.88338,True,"1 optimal configuration(s); open (1-based) [12, 16, 27, 33, 35]"
+33,min_ENS_R1,55813.75,55813.75,True,"4 optimal configuration(s); open (1-based) [6, 10, 13, 27, 36]; [6, 10, 14, 27, 36]; [7, 10, 13, 27, 36]; [7, 10, 14, 27, 36]"
+33,min_ENS_R2,12237.897344,12237.897344,True,"1 optimal configuration(s); open (1-based) [12, 16, 27, 33, 35]"
+33,min_SAIDI_R0,10.782877917,10.782877917,True,"1 optimal configuration(s); open (1-based) [12, 16, 27, 33, 35]"
+33,min_loss_open_sets,"[[7, 9, 14, 32, 37]]","[[7, 9, 14, 32, 37]]",True,
+69,n_radial_enumerated,407924,407924,True,
+69,matrix_tree_count,407924,407924,True,
+69,n_candidate_subsets,4187106,4187106,True,
+69,cotree_set_equals_table,True,True,True,
+69,n_pf_nonconverged,17703,17703,True,
+69,min_loss_kw,99.618941,99.618941,True,"4 optimal configuration(s); open (1-based) [14, 55, 61, 69, 70]; [14, 56, 61, 69, 70]; [14, 57, 61, 69, 70]; [14, 58, 61, 69, 70]"
+69,min_ENS_R0,62135.080849,62135.080849,True,"1 optimal configuration(s); open (1-based) [14, 40, 56, 71, 73]"
+69,min_ENS_R1,110194.95,110194.95,True,"16 optimal configuration(s); open (1-based) [14, 17, 24, 55, 69]; [14, 17, 24, 56, 69]; [14, 17, 24, 57, 69]; [14, 17, 24, 58, 69]; [14, 17, 25, 55, 69]; [14, 17, 25, 56, 69]"
+69,min_ENS_R2,21393.366791,21393.366791,True,"1 optimal configuration(s); open (1-based) [9, 12, 13, 56, 73]"
+69,min_SAIDI_R0,16.335879589,16.335879589,True,"1 optimal configuration(s); open (1-based) [14, 40, 56, 71, 73]"
+69,min_loss_open_sets,"[[14, 55, 61, 69, 70], [14, 56, 61, 69, 70], [14, 57, 61, 69, 70], [14, 58, 61, 69, 70]]","[[14, 55, 61, 69, 70], [14, 56, 61, 69, 70], [14, 57, 61, 69, 70], [14, 58, 61, 69, 70]]",True,

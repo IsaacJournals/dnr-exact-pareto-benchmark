@@ -1,0 +1,37 @@
+config,alg,enc,setting,sampling,crossover,crossover_prob,crossover_eta,crossover_vtype,crossover_repair,mutation,mutation_eta,mutation_prob_var,mutation_repair,algorithm_repair,pop_size,n_offsprings,duplicate_elimination,objective_scaling,moead_neighbours
+S1,NSGA2,E1R,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,DefaultDuplicateElimination,none,
+S1,NSGA2,E1P,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,DefaultDuplicateElimination,none,
+S1,NSGA2,E2,S1,FloatRandomSampling,SBX,0.9,15.0,None,NoneType,PM,20.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,DefaultDuplicateElimination,none,
+S1,NSGA3,E1R,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,DefaultDuplicateElimination,none,
+S1,NSGA3,E1P,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,DefaultDuplicateElimination,none,
+S1,NSGA3,E2,S1,FloatRandomSampling,SBX,0.9,15.0,None,NoneType,PM,20.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,DefaultDuplicateElimination,none,
+S1,SPEA2,E1R,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,DefaultDuplicateElimination,none,
+S1,SPEA2,E1P,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,DefaultDuplicateElimination,none,
+S1,SPEA2,E2,S1,FloatRandomSampling,SBX,0.9,15.0,None,NoneType,PM,20.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,DefaultDuplicateElimination,none,
+S1,MOEAD,E1R,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,NoDuplicateElimination,none,20.0
+S1,MOEAD,E1P,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,NoDuplicateElimination,none,20.0
+S1,MOEAD,E2,S1,FloatRandomSampling,SBX,0.9,15.0,None,NoneType,PM,20.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,NoDuplicateElimination,none,20.0
+S1,SMSEMOA,E1R,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,DefaultDuplicateElimination,none,
+S1,SMSEMOA,E1P,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,DefaultDuplicateElimination,none,
+S1,SMSEMOA,E2,S1,FloatRandomSampling,SBX,0.9,15.0,None,NoneType,PM,20.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,DefaultDuplicateElimination,none,
+S1,AGEMOEA,E1R,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,DefaultDuplicateElimination,none,
+S1,AGEMOEA,E1P,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,DefaultDuplicateElimination,none,
+S1,AGEMOEA,E2,S1,FloatRandomSampling,SBX,0.9,15.0,None,NoneType,PM,20.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,DefaultDuplicateElimination,none,
+tuned,NSGA2,E1R,S3,IntegerRandomSampling,SBX,0.9,5.0,<class 'float'>,RoundingRepair,PM,5.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,NSGA2,E1P,S3,IntegerRandomSampling,SBX,0.9,5.0,<class 'float'>,RoundingRepair,PM,5.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,NSGA2,E2,S3,FloatRandomSampling,SBX,0.9,5.0,None,NoneType,PM,5.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,NSGA3,E1R,S3,IntegerRandomSampling,SBX,0.9,5.0,<class 'float'>,RoundingRepair,PM,5.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,NSGA3,E1P,S3,IntegerRandomSampling,SBX,0.9,5.0,<class 'float'>,RoundingRepair,PM,5.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,NSGA3,E2,S3,FloatRandomSampling,SBX,0.9,5.0,None,NoneType,PM,5.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,SPEA2,E1R,S3,IntegerRandomSampling,SBX,0.9,5.0,<class 'float'>,RoundingRepair,PM,5.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,SPEA2,E1P,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,DefaultDuplicateElimination,none,
+tuned,SPEA2,E2,S3,FloatRandomSampling,SBX,0.9,5.0,None,NoneType,PM,5.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,MOEAD,E1R,S3,IntegerRandomSampling,SBX,0.9,5.0,<class 'float'>,RoundingRepair,PM,5.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,NoDuplicateElimination,base-case,20.0
+tuned,MOEAD,E1P,S3,IntegerRandomSampling,SBX,0.9,5.0,<class 'float'>,RoundingRepair,PM,5.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,NoDuplicateElimination,base-case,20.0
+tuned,MOEAD,E2,S3,FloatRandomSampling,SBX,0.9,5.0,None,NoneType,PM,5.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,NoDuplicateElimination,base-case,20.0
+tuned,SMSEMOA,E1R,S3,IntegerRandomSampling,SBX,0.9,5.0,<class 'float'>,RoundingRepair,PM,5.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,SMSEMOA,E1P,S3,IntegerRandomSampling,SBX,0.9,5.0,<class 'float'>,RoundingRepair,PM,5.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,SMSEMOA,E2,S3,FloatRandomSampling,SBX,0.9,5.0,None,NoneType,PM,5.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,AGEMOEA,E1R,S1,IntegerRandomSampling,SBX,0.9,15.0,<class 'float'>,RoundingRepair,PM,20.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,LoopRepair,50,50,DefaultDuplicateElimination,none,
+tuned,AGEMOEA,E1P,S3,IntegerRandomSampling,SBX,0.9,5.0,<class 'float'>,RoundingRepair,PM,5.0,"1/n (pymoo default min(0.5,1/n))",RoundingRepair,NoRepair,50,50,DefaultDuplicateElimination,base-case,
+tuned,AGEMOEA,E2,S3,FloatRandomSampling,SBX,0.9,5.0,None,NoneType,PM,5.0,"1/n (pymoo default min(0.5,1/n))",NoneType,NoRepair,50,50,DefaultDuplicateElimination,base-case,

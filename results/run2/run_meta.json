@@ -1,0 +1,187 @@
+{
+ "run_label": "STANDARD_RUN",
+ "entry_point": "src/run2/run_all.sh",
+ "protocol": "results/run2/PROTOCOL.md",
+ "deterministic": "yes: all random streams are seeded (pymoo seed = run seed; repair rng 10000+seed; RS/PLS rng = seed; mechanism sampling seed 2026); only the timing columns cpu_s_*/wall_s_* differ between executions; see determinism_check.csv",
+ "python": "3.13.18",
+ "platform": "Linux-6.18.44-fc-v2641-x86_64-with-glibc2.39",
+ "processor": "x86_64",
+ "n_cpus": 4,
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "scipy": "1.18.1",
+ "pymoo": "0.6.2",
+ "matplotlib": "3.11.2",
+ "seeds": {
+  "benchmark": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24,
+   25,
+   26,
+   27,
+   28,
+   29
+  ],
+  "tuning": [
+   100,
+   101,
+   102,
+   103,
+   104
+  ],
+  "mechanisms": 2026,
+  "bootstrap": 0
+ },
+ "budgets_unique": {
+  "33": [
+   2000,
+   10000
+  ],
+  "69": [
+   5000,
+   25000
+  ]
+ },
+ "raw_cap_factor": 5,
+ "population": 50,
+ "instances": {
+  "33-R0": {
+   "feeder": "33",
+   "objs": [
+    "loss_kw",
+    "ENS_R0"
+   ],
+   "front": "front_33_F2E_U.csv",
+   "primary": true
+  },
+  "33-R1": {
+   "feeder": "33",
+   "objs": [
+    "loss_kw",
+    "ENS_R1"
+   ],
+   "front": "front_33_F2E_R1_U.csv",
+   "primary": false
+  },
+  "33-R2": {
+   "feeder": "33",
+   "objs": [
+    "loss_kw",
+    "ENS_R2"
+   ],
+   "front": "front_33_F2E_R2_U.csv",
+   "primary": false
+  },
+  "69-R0": {
+   "feeder": "69",
+   "objs": [
+    "loss_kw",
+    "ENS_R0"
+   ],
+   "front": "front_69_F2E_U.csv",
+   "primary": true
+  },
+  "69-R1": {
+   "feeder": "69",
+   "objs": [
+    "loss_kw",
+    "ENS_R1"
+   ],
+   "front": "front_69_F2E_R1_U.csv",
+   "primary": false
+  },
+  "69-R2": {
+   "feeder": "69",
+   "objs": [
+    "loss_kw",
+    "ENS_R2"
+   ],
+   "front": "front_69_F2E_R2_U.csv",
+   "primary": false
+  },
+  "69-R0-F3": {
+   "feeder": "69",
+   "objs": [
+    "loss_kw",
+    "ENS_R0",
+    "SAIDI_R0"
+   ],
+   "front": "front_69_F3_U.csv",
+   "primary": false
+  }
+ },
+ "timing_log_totals_s": {
+  "r2_tune.log": "total 1318.503613948822",
+  "r3_bench.log": "total 2104.8"
+ },
+ "n_benchmark_runs": 3570,
+ "generated": "2026-12-17T00:02:54.491241Z",
+ "output_sha256": {
+  "accounting_sensitivity.csv": "f6cc9059194e4c54fc1420d1de23ad788d8e849752618305c8643a3d15c25127",
+  "accounting_sensitivity_ranks.csv": "1aab905cbe893674db02ae456d260a2766eb0022a5e659acf3180161760b8d22",
+  "across_instance_friedman.csv": "e412ebfe775bf9db41687e580733c9b780fec353f3fa3fba947bf0f23ebc14fc",
+  "across_instance_ranks.csv": "1d4af39bdb5f7226131e22492d0d94e75678268ec51798454df6ed8c92b28b5a",
+  "aggregate_run2.csv": "bc554c9f1d9d66a9ec0c566fa9d438a03153ba71dff2b47a82f58801829f7cdd",
+  "checks_fronts.csv": "7a33341eeab44ace775012a9a9a2a7d19f5dc8417b2ce34f0a90f0d14dbb429b",
+  "checks_ground_truth.csv": "983f7cc565f4e59e27432a002cf488d0b7507200a6fc5590db162cc88ebbe769",
+  "curves_33-R0.csv.gz": "00d4061238a687d6a6879d68184091eeedc4bd508b73b27629ff8c009bfb3cd3",
+  "curves_33-R1.csv.gz": "6830272658cbb9cda10e23cec7904595cf2df1bcc8b5694c02c609c29c7ce88b",
+  "curves_33-R2.csv.gz": "3e9eb06718469bb5472e8b2845f39079a76ec65da9eb97a433cb74cd115a13fc",
+  "curves_69-R0-F3.csv.gz": "8de0cc4f6260aa6fa840805b791a1fc7698dee225ccad328e62982210b526724",
+  "curves_69-R0.csv.gz": "6c11c1942249d81ac6657fdb1fa3338a0702717b003716c6a2d184159327ab68",
+  "curves_69-R1.csv.gz": "02af80a5e97423255930c7f40b6e1c06ef32b9e6828669530ba75ed41b89c54b",
+  "curves_69-R2.csv.gz": "795ef222a16f7dfc35a2526de71ae0bbae4f4482ced3d68886154125fcd0a22e",
+  "decoder_bias_all_configs_33.csv.gz": "4e0e4d40320e94e06ae8496983c9ef3073e2484762fb857fa6b7f4263ff7fc07",
+  "decoder_bias_all_configs_69.csv.gz": "8462cb96abc93f04220c823f47186931d3bd6b95539e10f5ffbe0a6740859a61",
+  "decoder_bias_front.csv": "12d9cb171a8190540dfd3d5c50b45c728f27c99c7d36c274810a19a650446db9",
+  "decoder_bias_summary.csv": "2905f5594eb6b702584dffbb4bfda612135ab151641d5df283831e31b01acba9",
+  "determinism_check.csv": "1ccec5bce5f8dcff7bfa262d81452976042ad3e28b5e298ac0661122878ceee8",
+  "encoding_effect.csv": "0b294663ee697af50a8365534a931076070ec60f5151ce1acae97635afc02d35",
+  "figure_regeneration_check.csv": "73871069cce33022289095c221e1d54f0e76a84bfb63094e8b7ce79595f37798",
+  "gates_run2.csv": "3fb586df59d0af2ee856aeae1a4b49b8a45fcd33e40d70a46b4d94fd7bdc5b21",
+  "hard_point_attrs.csv": "f152dfde57bbd1ec4878f4ce71191eb565e6dd0e0a13c2210727a2a433c60afb",
+  "hard_points_correlates.csv": "ffb0bc00f09846935c29583897198476861babeb68d54c37772573b28dd2654b",
+  "hard_points_find_rates.csv": "1c936da356d76496676a7d14f5826ee154fecb55b956e2307c6a1661d6bb3166",
+  "operators_check.csv": "9fc80547b1574379922fb89ff01df1171a384dc5e429ed190715297a44870dab",
+  "operators_check_summary.csv": "da4e034b73cdf880fe1e465a5203d718af4841714a9758cdab05cc926a4f81f0",
+  "plateau_0982033.csv": "2819caaf4a5417c24d5f5c59f58ab4296f3f9112fb907e0d58ac65ea5122ca0c",
+  "plateau_0982033.json": "83b12ab0ad4cc78c1d5b1f87aad4728039a1f91c8dfcccc1702691929a519b03",
+  "plateau_genotype_distances.csv": "e6fef880f2cd777e1d1f03e3b90d7ec6288617fc1bbc2acf546fe81bc653efa6",
+  "pls_comparison.csv": "843a84b5500b20611c84de2c50b8f3fefc07afdce3e03c325a0a23ae91bc8934",
+  "raw_33-R0.csv": "8cf83907492b240803780cd131e4f9550b132b7cec9f82f6652c8c522e1e2fda",
+  "raw_33-R1.csv": "bec29755d2da44a951418ef2e80b816d58fb77225be53a11735d6052aa73ef78",
+  "raw_33-R2.csv": "0f29eb733076c25a5112dd7a3fb190cdeb85b0794441fadecdcaa3b0b57a9e88",
+  "raw_69-R0-F3.csv": "c96529be02c321e10888aa9cff7e70600d67a6378aafdd86ad8d09e0cf5fad03",
+  "raw_69-R0.csv": "32925f0e547a75b008c753010143a90f81fb9ac1237608a46800153ebb324812",
+  "raw_69-R1.csv": "940d4e1d744ebba29a98109cacc44812251d7965421827b37bf81da299b54704",
+  "raw_69-R2.csv": "75790d1a60260c568b9a34fdc40feaa68f14b014a062902d192e91ebcccf45c6",
+  "stats_friedman_run2.csv": "4a2d41ef456f97c04933d14b2a1daa3ccc1491c64a921a97840331f390118dd0",
+  "stats_ranks_run2.csv": "a88228578a6456511e917c87968194bf580fd6b5ec8332d003b6e896cbd97a65",
+  "tuning_choice.csv": "37690ad236f05711a71904a5095d4f09a7b6fc91bf9b17da1ee661411dd32d2a",
+  "tuning_raw.csv": "7835e64cb0fa100e4f0bf0357d438bbb92ccde649a3bca3191b948afa9d35631",
+  "tuning_summary.csv": "9670e620107a45ac918ef93cfaefd2a095cff0ebdb1f193d04ce487ce4c079f8"
+ }
+}

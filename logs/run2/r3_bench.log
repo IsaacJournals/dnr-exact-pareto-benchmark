@@ -1,0 +1,455 @@
+runs total 3570 to do 3570
+1/3570 71s last ('69-R0', 'MOEAD', 'E1P', 'S3', 3) hv 1.0000 uniq 7464 raw 125000
+21/3570 575s last ('69-R0', 'MOEAD', 'E1P', 'S3', 20) hv 0.9861 uniq 6802 raw 125000
+41/3570 1007s last ('69-R0', 'MOEAD', 'E1R', 'S3', 10) hv 0.9861 uniq 8080 raw 125000
+61/3570 1399s last ('69-R0', 'MOEAD', 'E2', 'S3', 0) hv 0.7569 uniq 835 raw 125000
+81/3570 1814s last ('69-R0', 'MOEAD', 'E2', 'S3', 20) hv 0.8362 uniq 655 raw 125000
+101/3570 2015s last ('69-R0', 'AGEMOEA', 'E1P', 'S3', 10) hv 1.0000 uniq 15275 raw 125000
+121/3570 2149s last ('69-R0', 'AGEMOEA', 'E1R', 'S1', 1) hv 1.0000 uniq 17180 raw 125000
+141/3570 2333s last ('69-R0', 'AGEMOEA', 'E1R', 'S1', 21) hv 1.0000 uniq 16784 raw 125000
+161/3570 2498s last ('69-R0', 'AGEMOEA', 'E2', 'S3', 10) hv 1.0000 uniq 2753 raw 125000
+181/3570 2658s last ('69-R0', 'AGEMOEA', 'E2', 'S3', 29) hv 0.9861 uniq 2356 raw 125000
+201/3570 2787s last ('33-R0', 'MOEAD', 'E1P', 'S3', 20) hv 0.9990 uniq 2302 raw 50000
+221/3570 2924s last ('33-R0', 'MOEAD', 'E1R', 'S3', 10) hv 0.9990 uniq 3707 raw 50000
+241/3570 3068s last ('33-R0', 'MOEAD', 'E2', 'S3', 0) hv 0.8288 uniq 409 raw 50000
+261/3570 3204s last ('33-R0', 'MOEAD', 'E2', 'S3', 20) hv 0.8171 uniq 201 raw 50000
+281/3570 3306s last ('69-R0', 'NSGA2', 'E1P', 'S3', 10) hv 1.0000 uniq 15635 raw 125000
+301/3570 3389s last ('69-R0', 'NSGA2', 'E1R', 'S3', 0) hv 1.0000 uniq 24528 raw 125000
+321/3570 3473s last ('69-R0', 'NSGA2', 'E1R', 'S3', 20) hv 1.0000 uniq 24274 raw 125000
+341/3570 3558s last ('69-R0', 'NSGA2', 'E2', 'S3', 10) hv 0.8067 uniq 3812 raw 125000
+361/3570 3641s last ('69-R0', 'NSGA3', 'E1P', 'S3', 0) hv 1.0000 uniq 16295 raw 125000
+381/3570 3731s last ('69-R0', 'NSGA3', 'E1P', 'S3', 20) hv 0.9861 uniq 13625 raw 125000
+401/3570 3819s last ('69-R0', 'NSGA3', 'E1R', 'S3', 11) hv 1.0000 uniq 23963 raw 125000
+421/3570 3912s last ('69-R0', 'NSGA3', 'E2', 'S3', 0) hv 0.8085 uniq 3486 raw 125000
+441/3570 4005s last ('69-R0', 'NSGA3', 'E2', 'S3', 20) hv 1.0000 uniq 2855 raw 125000
+461/3570 4093s last ('69-R0', 'SMSEMOA', 'E1P', 'S3', 10) hv 1.0000 uniq 15353 raw 125000
+481/3570 4175s last ('69-R0', 'SMSEMOA', 'E1R', 'S3', 0) hv 1.0000 uniq 23922 raw 125000
+501/3570 4265s last ('69-R0', 'SMSEMOA', 'E1R', 'S3', 20) hv 1.0000 uniq 23771 raw 125000
+521/3570 4357s last ('69-R0', 'SMSEMOA', 'E2', 'S3', 10) hv 1.0000 uniq 2535 raw 125000
+541/3570 4448s last ('69-R0', 'SPEA2', 'E1P', 'S3', 0) hv 1.0000 uniq 15579 raw 125000
+561/3570 4541s last ('69-R0', 'SPEA2', 'E1P', 'S3', 20) hv 0.9861 uniq 13353 raw 125000
+581/3570 4641s last ('69-R0', 'SPEA2', 'E1R', 'S3', 10) hv 1.0000 uniq 24017 raw 125000
+601/3570 4746s last ('69-R0', 'SPEA2', 'E2', 'S3', 0) hv 1.0000 uniq 2569 raw 125000
+621/3570 4877s last ('69-R0', 'SPEA2', 'E2', 'S3', 20) hv 1.0000 uniq 2495 raw 125000
+641/3570 4949s last ('33-R0', 'AGEMOEA', 'E1P', 'S3', 10) hv 1.0000 uniq 6870 raw 50000
+661/3570 5000s last ('33-R0', 'AGEMOEA', 'E1R', 'S1', 0) hv 0.9990 uniq 4754 raw 50000
+681/3570 5074s last ('33-R0', 'AGEMOEA', 'E1R', 'S1', 20) hv 1.0000 uniq 4918 raw 50000
+701/3570 5136s last ('33-R0', 'AGEMOEA', 'E2', 'S3', 10) hv 0.9949 uniq 967 raw 50000
+721/3570 5184s last ('33-R0', 'AGEMOEA', 'E2', 'S3', 29) hv 0.9979 uniq 908 raw 50000
+741/3570 5212s last ('33-R0', 'NSGA2', 'E1P', 'S3', 20) hv 1.0000 uniq 7234 raw 50000
+761/3570 5242s last ('33-R0', 'NSGA2', 'E1R', 'S3', 10) hv 1.0000 uniq 9467 raw 50000
+781/3570 5273s last ('33-R0', 'NSGA2', 'E1R', 'S3', 29) hv 1.0000 uniq 9504 raw 50000
+801/3570 5296s last ('33-R0', 'NSGA2', 'E2', 'S3', 20) hv 1.0000 uniq 1325 raw 50000
+821/3570 5326s last ('33-R0', 'NSGA3', 'E1P', 'S3', 9) hv 1.0000 uniq 7145 raw 50000
+841/3570 5361s last ('33-R0', 'NSGA3', 'E1R', 'S3', 0) hv 1.0000 uniq 9457 raw 50000
+861/3570 5399s last ('33-R0', 'NSGA3', 'E1R', 'S3', 20) hv 1.0000 uniq 9514 raw 50000
+881/3570 5429s last ('33-R0', 'NSGA3', 'E2', 'S3', 10) hv 1.0000 uniq 1899 raw 50000
+901/3570 5457s last ('33-R0', 'SMSEMOA', 'E1P', 'S3', 0) hv 1.0000 uniq 6940 raw 50000
+921/3570 5489s last ('33-R0', 'SMSEMOA', 'E1P', 'S3', 20) hv 1.0000 uniq 7015 raw 50000
+941/3570 5523s last ('33-R0', 'SMSEMOA', 'E1R', 'S3', 10) hv 1.0000 uniq 9409 raw 50000
+961/3570 5558s last ('33-R0', 'SMSEMOA', 'E2', 'S3', 0) hv 0.9990 uniq 1125 raw 50000
+981/3570 5587s last ('33-R0', 'SMSEMOA', 'E2', 'S3', 20) hv 1.0000 uniq 1241 raw 50000
+1001/3570 5620s last ('33-R0', 'SPEA2', 'E1P', 'S3', 9) hv 1.0000 uniq 6663 raw 50000
+1021/3570 5657s last ('33-R0', 'SPEA2', 'E1R', 'S3', 0) hv 1.0000 uniq 9494 raw 50000
+1041/3570 5697s last ('33-R0', 'SPEA2', 'E1R', 'S3', 20) hv 1.0000 uniq 9029 raw 50000
+1061/3570 5739s last ('33-R0', 'SPEA2', 'E2', 'S3', 10) hv 0.9990 uniq 1408 raw 50000
+1081/3570 5776s last ('33-R0', 'PLS', 'tree', '-', 2) hv 0.9990 uniq 10000 raw 11198
+1101/3570 5780s last ('33-R0', 'PLS', 'tree', '-', 20) hv 0.9990 uniq 10000 raw 11115
+1121/3570 5782s last ('33-R0', 'RS', 'E1P', '-', 11) hv 0.5848 uniq 10000 raw 10250
+1141/3570 5782s last ('33-R0', 'RS', 'E1R', '-', 2) hv 0.8352 uniq 10000 raw 12250
+1161/3570 5785s last ('33-R0', 'RS', 'E1R', '-', 20) hv 0.9183 uniq 10000 raw 12300
+1181/3570 5788s last ('33-R0', 'RS', 'E2', '-', 10) hv 0.8842 uniq 10000 raw 11200
+1201/3570 5792s last ('69-R0', 'PLS', 'tree', '-', 0) hv 1.0000 uniq 25000 raw 25837
+1221/3570 5805s last ('69-R0', 'PLS', 'tree', '-', 20) hv 1.0000 uniq 25000 raw 25766
+1241/3570 5809s last ('69-R0', 'RS', 'E1P', '-', 12) hv 0.8050 uniq 25000 raw 25200
+1261/3570 5812s last ('69-R0', 'RS', 'E1R', '-', 0) hv 0.8116 uniq 25000 raw 26600
+1281/3570 5820s last ('69-R0', 'RS', 'E1R', '-', 20) hv 0.8054 uniq 25000 raw 26700
+1301/3570 5828s last ('69-R0', 'RS', 'E2', '-', 10) hv 0.9008 uniq 25000 raw 25900
+1321/3570 5863s last ('33-R1', 'MOEAD', 'E1R', 'S3', 1) hv 1.0000 uniq 4156 raw 50000
+1341/3570 6004s last ('33-R1', 'MOEAD', 'E1R', 'S3', 20) hv 1.0000 uniq 4028 raw 50000
+1361/3570 6142s last ('33-R1', 'MOEAD', 'E2', 'S3', 12) hv 0.0000 uniq 266 raw 50000
+1381/3570 6278s last ('33-R2', 'MOEAD', 'E1R', 'S3', 0) hv 1.0000 uniq 3743 raw 50000
+1401/3570 6412s last ('33-R2', 'MOEAD', 'E1R', 'S3', 20) hv 0.9903 uniq 3821 raw 50000
+1421/3570 6543s last ('33-R2', 'MOEAD', 'E2', 'S3', 10) hv 0.8254 uniq 366 raw 50000
+1441/3570 6672s last ('33-R1', 'AGEMOEA', 'E1R', 'S1', 0) hv 1.0000 uniq 5435 raw 50000
+1461/3570 6792s last ('33-R1', 'AGEMOEA', 'E1R', 'S1', 20) hv 1.0000 uniq 5275 raw 50000
+1481/3570 6871s last ('33-R1', 'AGEMOEA', 'E2', 'S3', 10) hv 0.9940 uniq 635 raw 50000
+1501/3570 6935s last ('33-R2', 'AGEMOEA', 'E1R', 'S1', 0) hv 1.0000 uniq 4834 raw 50000
+1521/3570 7020s last ('33-R2', 'AGEMOEA', 'E1R', 'S1', 20) hv 1.0000 uniq 4788 raw 50000
+1541/3570 7085s last ('33-R2', 'AGEMOEA', 'E2', 'S3', 10) hv 0.9891 uniq 1102 raw 50000
+1561/3570 7140s last ('33-R1', 'NSGA2', 'E1R', 'S3', 0) hv 1.0000 uniq 9569 raw 50000
+1581/3570 7195s last ('33-R1', 'NSGA2', 'E1R', 'S3', 20) hv 1.0000 uniq 9695 raw 50000
+1601/3570 7231s last ('33-R1', 'NSGA2', 'E2', 'S3', 10) hv 1.0000 uniq 851 raw 50000
+1621/3570 7261s last ('33-R1', 'NSGA3', 'E1R', 'S3', 0) hv 1.0000 uniq 9957 raw 50000
+1641/3570 7311s last ('33-R1', 'NSGA3', 'E1R', 'S3', 20) hv 1.0000 uniq 9864 raw 50000
+1661/3570 7345s last ('33-R1', 'NSGA3', 'E2', 'S3', 10) hv 1.0000 uniq 949 raw 50000
+1681/3570 7380s last ('33-R1', 'SMSEMOA', 'E1R', 'S3', 0) hv 1.0000 uniq 10000 raw 49700
+1701/3570 7439s last ('33-R1', 'SMSEMOA', 'E1R', 'S3', 20) hv 1.0000 uniq 9947 raw 50000
+1721/3570 7478s last ('33-R1', 'SMSEMOA', 'E2', 'S3', 10) hv 1.0000 uniq 692 raw 50000
+1741/3570 7513s last ('33-R1', 'SPEA2', 'E1R', 'S3', 0) hv 1.0000 uniq 10000 raw 49850
+1761/3570 7563s last ('33-R1', 'SPEA2', 'E1R', 'S3', 20) hv 1.0000 uniq 9965 raw 50000
+1781/3570 7611s last ('33-R1', 'SPEA2', 'E2', 'S3', 10) hv 1.0000 uniq 849 raw 50000
+1801/3570 7655s last ('33-R2', 'NSGA2', 'E1R', 'S3', 0) hv 1.0000 uniq 10000 raw 49750
+1821/3570 7687s last ('33-R2', 'NSGA2', 'E1R', 'S3', 20) hv 1.0000 uniq 10000 raw 49200
+1841/3570 7714s last ('33-R2', 'NSGA2', 'E2', 'S3', 10) hv 0.9988 uniq 1922 raw 50000
+1861/3570 7743s last ('33-R2', 'NSGA3', 'E1R', 'S3', 1) hv 1.0000 uniq 9559 raw 50000
+1881/3570 7790s last ('33-R2', 'NSGA3', 'E1R', 'S3', 20) hv 1.0000 uniq 9500 raw 50000
+1901/3570 7820s last ('33-R2', 'NSGA3', 'E2', 'S3', 10) hv 1.0000 uniq 2166 raw 50000
+1921/3570 7849s last ('33-R2', 'SMSEMOA', 'E1R', 'S3', 0) hv 1.0000 uniq 9566 raw 50000
+1941/3570 7885s last ('33-R2', 'SMSEMOA', 'E1R', 'S3', 20) hv 1.0000 uniq 9336 raw 50000
+1961/3570 7917s last ('33-R2', 'SMSEMOA', 'E2', 'S3', 11) hv 0.9891 uniq 1163 raw 50000
+1981/3570 7948s last ('33-R2', 'SPEA2', 'E1R', 'S3', 1) hv 1.0000 uniq 9392 raw 50000
+2001/3570 7987s last ('33-R2', 'SPEA2', 'E1R', 'S3', 21) hv 1.0000 uniq 9363 raw 50000
+2021/3570 8027s last ('33-R2', 'SPEA2', 'E2', 'S3', 10) hv 1.0000 uniq 2147 raw 50000
+2041/3570 8063s last ('33-R1', 'PLS', 'tree', '-', 2) hv 1.0000 uniq 10000 raw 11206
+2061/3570 8066s last ('33-R1', 'PLS', 'tree', '-', 20) hv 1.0000 uniq 10000 raw 11221
+2081/3570 8069s last ('33-R1', 'RS', 'E1R', '-', 10) hv 0.6995 uniq 10000 raw 12450
+2101/3570 8072s last ('33-R1', 'RS', 'E1R', '-', 29) hv 0.5635 uniq 10000 raw 12400
+2121/3570 8074s last ('33-R1', 'RS', 'E2', '-', 20) hv 0.3741 uniq 10000 raw 11300
+2141/3570 8077s last ('33-R2', 'PLS', 'tree', '-', 10) hv 1.0000 uniq 10000 raw 11170
+2161/3570 8081s last ('33-R2', 'RS', 'E1R', '-', 1) hv 0.8939 uniq 10000 raw 12400
+2181/3570 8084s last ('33-R2', 'RS', 'E1R', '-', 20) hv 0.9091 uniq 10000 raw 12300
+2201/3570 8086s last ('33-R2', 'RS', 'E2', '-', 10) hv 0.8784 uniq 10000 raw 11200
+2221/3570 8158s last ('69-R1', 'MOEAD', 'E1R', 'S3', 0) hv 1.0000 uniq 10678 raw 125000
+2241/3570 8503s last ('69-R1', 'MOEAD', 'E1R', 'S3', 22) hv 1.0000 uniq 9711 raw 125000
+2261/3570 8852s last ('69-R1', 'MOEAD', 'E2', 'S3', 10) hv 0.9652 uniq 706 raw 125000
+2281/3570 9187s last ('69-R2', 'MOEAD', 'E1R', 'S3', 0) hv 1.0000 uniq 13984 raw 125000
+2301/3570 9510s last ('69-R2', 'MOEAD', 'E1R', 'S3', 20) hv 1.0000 uniq 12060 raw 125000
+2321/3570 9862s last ('69-R2', 'MOEAD', 'E2', 'S3', 10) hv 0.8077 uniq 339 raw 125000
+2341/3570 10144s last ('69-R1', 'AGEMOEA', 'E1R', 'S1', 1) hv 1.0000 uniq 8380 raw 125000
+2361/3570 10289s last ('69-R1', 'AGEMOEA', 'E1R', 'S1', 20) hv 1.0000 uniq 8310 raw 125000
+2381/3570 10433s last ('69-R1', 'AGEMOEA', 'E2', 'S3', 10) hv 0.9821 uniq 3293 raw 125000
+2401/3570 10575s last ('69-R2', 'AGEMOEA', 'E1R', 'S1', 0) hv 1.0000 uniq 23333 raw 125000
+2421/3570 10721s last ('69-R2', 'AGEMOEA', 'E1R', 'S1', 20) hv 1.0000 uniq 23470 raw 125000
+2441/3570 10863s last ('69-R2', 'AGEMOEA', 'E2', 'S3', 10) hv 0.9991 uniq 1959 raw 125000
+2461/3570 11000s last ('69-R1', 'NSGA2', 'E1R', 'S3', 1) hv 1.0000 uniq 19395 raw 125000
+2481/3570 11060s last ('69-R1', 'NSGA2', 'E1R', 'S3', 20) hv 1.0000 uniq 19238 raw 125000
+2501/3570 11125s last ('69-R1', 'NSGA2', 'E2', 'S3', 10) hv 0.9873 uniq 2710 raw 125000
+2521/3570 11194s last ('69-R1', 'NSGA3', 'E1R', 'S3', 0) hv 1.0000 uniq 19740 raw 125000
+2541/3570 11265s last ('69-R1', 'NSGA3', 'E1R', 'S3', 20) hv 1.0000 uniq 19592 raw 125000
+2561/3570 11343s last ('69-R1', 'NSGA3', 'E2', 'S3', 10) hv 1.0000 uniq 3365 raw 125000
+2581/3570 11422s last ('69-R1', 'NSGA3', 'E2', 'S3', 29) hv 1.0000 uniq 4048 raw 125000
+2601/3570 11490s last ('69-R1', 'SMSEMOA', 'E1R', 'S3', 20) hv 1.0000 uniq 20804 raw 125000
+2621/3570 11568s last ('69-R1', 'SMSEMOA', 'E2', 'S3', 10) hv 1.0000 uniq 4297 raw 125000
+2641/3570 11653s last ('69-R1', 'SPEA2', 'E1R', 'S3', 0) hv 1.0000 uniq 19168 raw 125000
+2661/3570 11744s last ('69-R1', 'SPEA2', 'E1R', 'S3', 20) hv 1.0000 uniq 19088 raw 125000
+2681/3570 11859s last ('69-R1', 'SPEA2', 'E2', 'S3', 11) hv 1.0000 uniq 5351 raw 125000
+2701/3570 11985s last ('69-R2', 'NSGA2', 'E1R', 'S3', 2) hv 1.0000 uniq 25000 raw 91600
+2721/3570 12037s last ('69-R2', 'NSGA2', 'E1R', 'S3', 20) hv 1.0000 uniq 25000 raw 91300
+2741/3570 12099s last ('69-R2', 'NSGA2', 'E2', 'S3', 10) hv 1.0000 uniq 1693 raw 125000
+2761/3570 12169s last ('69-R2', 'NSGA2', 'E2', 'S3', 29) hv 1.0000 uniq 1689 raw 125000
+2781/3570 12227s last ('69-R2', 'NSGA3', 'E1R', 'S3', 19) hv 1.0000 uniq 25000 raw 93250
+2801/3570 12300s last ('69-R2', 'NSGA3', 'E2', 'S3', 10) hv 1.0000 uniq 1913 raw 125000
+2821/3570 12378s last ('69-R2', 'NSGA3', 'E2', 'S3', 29) hv 0.9960 uniq 1655 raw 125000
+2841/3570 12440s last ('69-R2', 'SMSEMOA', 'E1R', 'S3', 20) hv 1.0000 uniq 25000 raw 93050
+2861/3570 12517s last ('69-R2', 'SMSEMOA', 'E2', 'S3', 10) hv 1.0000 uniq 1381 raw 125000
+2881/3570 12601s last ('69-R2', 'SMSEMOA', 'E2', 'S3', 29) hv 1.0000 uniq 1460 raw 125000
+2901/3570 12665s last ('69-R2', 'SPEA2', 'E1R', 'S3', 20) hv 1.0000 uniq 25000 raw 93100
+2921/3570 12766s last ('69-R2', 'SPEA2', 'E2', 'S3', 10) hv 1.0000 uniq 1663 raw 125000
+2941/3570 12954s last ('69-R1', 'PLS', 'tree', '-', 1) hv 1.0000 uniq 25000 raw 25581
+2961/3570 13402s last ('69-R1', 'PLS', 'tree', '-', 20) hv 1.0000 uniq 25000 raw 25557
+2981/3570 13531s last ('69-R1', 'RS', 'E1R', '-', 12) hv 0.9615 uniq 25000 raw 26650
+3001/3570 13546s last ('69-R1', 'RS', 'E2', '-', 2) hv 0.9650 uniq 25000 raw 25800
+3021/3570 13560s last ('69-R1', 'RS', 'E2', '-', 22) hv 0.9414 uniq 25000 raw 25900
+3041/3570 13579s last ('69-R2', 'PLS', 'tree', '-', 12) hv 1.0000 uniq 25000 raw 25816
+3061/3570 13592s last ('69-R2', 'RS', 'E1R', '-', 0) hv 0.6835 uniq 25000 raw 26600
+3081/3570 13599s last ('69-R2', 'RS', 'E1R', '-', 20) hv 0.7109 uniq 25000 raw 26700
+3101/3570 13607s last ('69-R2', 'RS', 'E2', '-', 10) hv 0.7663 uniq 25000 raw 25900
+3121/3570 13678s last ('69-R0-F3', 'MOEAD', 'E1R', 'S3', 2) hv 0.9682 uniq 9678 raw 125015
+3141/3570 14007s last ('69-R0-F3', 'MOEAD', 'E1R', 'S3', 21) hv 0.9646 uniq 8545 raw 125015
+3161/3570 14337s last ('69-R0-F3', 'MOEAD', 'E2', 'S3', 10) hv 0.8462 uniq 1099 raw 125015
+3181/3570 14649s last ('69-R0-F3', 'AGEMOEA', 'E1R', 'S1', 0) hv 1.0000 uniq 13475 raw 125000
+3201/3570 14811s last ('69-R0-F3', 'AGEMOEA', 'E1R', 'S1', 19) hv 1.0000 uniq 11704 raw 125000
+3221/3570 14968s last ('69-R0-F3', 'AGEMOEA', 'E2', 'S3', 10) hv 0.9950 uniq 1967 raw 125000
+3241/3570 15104s last ('69-R0-F3', 'AGEMOEA', 'E2', 'S3', 29) hv 1.0000 uniq 2721 raw 125000
+3261/3570 15174s last ('69-R0-F3', 'NSGA2', 'E1R', 'S3', 20) hv 1.0000 uniq 24562 raw 125000
+3281/3570 15246s last ('69-R0-F3', 'NSGA2', 'E2', 'S3', 10) hv 0.7674 uniq 4607 raw 125000
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+3301/3570 15327s last ('69-R0-F3', 'NSGA3', 'E1R', 'S3', 0) hv 1.0000 uniq 24002 raw 125000
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+3321/3570 15411s last ('69-R0-F3', 'NSGA3', 'E1R', 'S3', 20) hv 1.0000 uniq 23994 raw 125000
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+3341/3570 15495s last ('69-R0-F3', 'NSGA3', 'E2', 'S3', 10) hv 1.0000 uniq 2460 raw 125000
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+WARNING: pop_size=50 is less than the number of reference directions ref_dirs=55.
+This might cause unwanted behavior of the algorithm. 
+Please make sure pop_size is equal or larger than the number of reference directions. 
+3361/3570 15576s last ('69-R0-F3', 'SMSEMOA', 'E1R', 'S3', 0) hv 1.0000 uniq 24095 raw 125000
+3381/3570 15664s last ('69-R0-F3', 'SMSEMOA', 'E1R', 'S3', 20) hv 1.0000 uniq 24224 raw 125000
+3401/3570 15758s last ('69-R0-F3', 'SMSEMOA', 'E2', 'S3', 10) hv 1.0000 uniq 2784 raw 125000
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "<repo>/src/run2/r3_bench.py", line 30, in run_and_store
+    r, c = C.one_run(t)
+           ~~~~~~~~~^^^
+  File "<repo>/src/run2/common2.py", line 455, in one_run
+    minimize(DNRProblem(inst, enc, ev), a, UniqueTermination(ev, Bmax, cap), seed=seed,
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+             verbose=False, copy_algorithm=False, copy_termination=False, callback=snap)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pymoo/optimize.py", line 48, in minimize
+    res = algorithm.run()
+  File "/usr/local/lib/python3.13/site-packages/pymoo/core/algorithm.py", line 145, in run
+    self.next()
+    ~~~~~~~~~^^
+  File "/usr/local/lib/python3.13/site-packages/pymoo/core/algorithm.py", line 167, in next
+    self.advance(infills=infills)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pymoo/core/algorithm.py", line 222, in advance
+    self._initialize_advance(infills=infills, **kwargs)
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/pymoo/algorithms/base/genetic.py", line 86, in _initialize_advance
+    self.pop = self.survival.do(
+               ~~~~~~~~~~~~~~~~^
+        self.problem,
+        ^^^^^^^^^^^^^
+    ...<4 lines>...
+        **kwargs,
+        ^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.13/site-packages/pymoo/util/__init__.py", line 35, in wrapper
+    return func(*args, random_state=random_state, **kwargs)
+  File "/usr/local/lib/python3.13/site-packages/pymoo/core/survival.py", line 83, in do
+    survivors = self._do(
+        problem,
+    ...<4 lines>...
+        **kwargs,
+    )
+  File "/usr/local/lib/python3.13/site-packages/pymoo/algorithms/moo/spea2.py", line 70, in _do
+    self.norm.update(F)
+    ~~~~~~~~~~~~~~~~^^^
+  File "/usr/local/lib/python3.13/site-packages/pymoo/algorithms/moo/nsga3.py", line 314, in update
+    self.ideal_point = np.min(np.vstack((self.ideal_point, F)), axis=0)
+                              ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/site-packages/numpy/_core/shape_base.py", line 290, in vstack
+    return _nx.concatenate(arrs, 0, dtype=dtype, casting=casting)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 2 and the array at index 1 has size 3
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<repo>/src/run2/r3_bench.py", line 55, in <module>
+    for i, (t, r) in enumerate(p.imap_unordered(run_and_store, [(t, sfx) for t in todo], chunksize=1)):
+                     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/multiprocessing/pool.py", line 873, in next
+    raise value
+ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 2 and the array at index 1 has size 3
+runs total 3570 to do 573
+1/573 25s last ('69-R0', 'SPEA2', 'E1P', 'S1', 3) hv 1.0000 uniq 6424 raw 125000
+21/573 153s last ('69-R0', 'SPEA2', 'E1P', 'S1', 20) hv 1.0000 uniq 6289 raw 125000
+41/573 263s last ('69-R0', 'SPEA2', 'E1R', 'S3', 10) hv 1.0000 uniq 24272 raw 125000
+61/573 369s last ('69-R0', 'SPEA2', 'E2', 'S3', 0) hv 1.0000 uniq 2696 raw 125000
+81/573 502s last ('69-R0', 'SPEA2', 'E2', 'S3', 20) hv 1.0000 uniq 2473 raw 125000
+101/573 589s last ('33-R0', 'SPEA2', 'E1P', 'S1', 9) hv 0.9990 uniq 2494 raw 50000
+121/573 648s last ('33-R0', 'SPEA2', 'E1R', 'S3', 0) hv 1.0000 uniq 9339 raw 50000
+141/573 690s last ('33-R0', 'SPEA2', 'E1R', 'S3', 20) hv 1.0000 uniq 9291 raw 50000
+161/573 735s last ('33-R0', 'SPEA2', 'E2', 'S3', 10) hv 0.9990 uniq 1419 raw 50000
+181/573 780s last ('33-R1', 'SPEA2', 'E1R', 'S3', 0) hv 1.0000 uniq 9931 raw 50000
+201/573 833s last ('33-R1', 'SPEA2', 'E1R', 'S3', 20) hv 1.0000 uniq 10000 raw 49650
+221/573 884s last ('33-R1', 'SPEA2', 'E2', 'S3', 10) hv 1.0000 uniq 806 raw 50000
+241/573 930s last ('33-R2', 'SPEA2', 'E1R', 'S3', 0) hv 1.0000 uniq 9432 raw 50000
+261/573 969s last ('33-R2', 'SPEA2', 'E1R', 'S3', 20) hv 1.0000 uniq 9443 raw 50000
+281/573 1009s last ('33-R2', 'SPEA2', 'E2', 'S3', 10) hv 1.0000 uniq 2013 raw 50000
+301/573 1060s last ('69-R1', 'SPEA2', 'E1R', 'S3', 0) hv 1.0000 uniq 19212 raw 125000
+321/573 1161s last ('69-R1', 'SPEA2', 'E1R', 'S3', 20) hv 1.0000 uniq 19012 raw 125000
+341/573 1293s last ('69-R1', 'SPEA2', 'E2', 'S3', 10) hv 1.0000 uniq 4309 raw 125000
+361/573 1419s last ('69-R2', 'SPEA2', 'E1R', 'S3', 0) hv 1.0000 uniq 25000 raw 88450
+381/573 1486s last ('69-R2', 'SPEA2', 'E1R', 'S3', 20) hv 1.0000 uniq 25000 raw 92700
+401/573 1591s last ('69-R2', 'SPEA2', 'E2', 'S3', 9) hv 1.0000 uniq 1812 raw 125000
+421/573 1717s last ('69-R2', 'SPEA2', 'E2', 'S3', 28) hv 1.0000 uniq 2059 raw 125000
+441/573 1808s last ('69-R0-F3', 'SPEA2', 'E1R', 'S3', 17) hv 1.0000 uniq 24366 raw 125000
+461/573 1916s last ('69-R0-F3', 'SPEA2', 'E2', 'S3', 7) hv 1.0000 uniq 3502 raw 125000
+481/573 2045s last ('69-R0-F3', 'SPEA2', 'E2', 'S3', 27) hv 1.0000 uniq 3032 raw 125000
+501/573 2068s last ('69-R0-F3', 'PLS', 'tree', '-', 17) hv 1.0000 uniq 25000 raw 25801
+521/573 2079s last ('69-R0-F3', 'RS', 'E1R', '-', 7) hv 0.8792 uniq 25000 raw 26650
+541/573 2087s last ('69-R0-F3', 'RS', 'E1R', '-', 27) hv 0.8150 uniq 25000 raw 26600
+561/573 2095s last ('69-R0-F3', 'RS', 'E2', '-', 17) hv 0.8551 uniq 25000 raw 25900
+573/573 2099s last ('69-R0-F3', 'RS', 'E2', '-', 29) hv 0.8500 uniq 25000 raw 25900
+33-R0 assembled 1320 rows
+69-R0 assembled 1320 rows
+33-R1 assembled 900 rows
+33-R2 assembled 900 rows
+69-R1 assembled 900 rows
+69-R2 assembled 900 rows
+69-R0-F3 assembled 900 rows
+total 2104.8
